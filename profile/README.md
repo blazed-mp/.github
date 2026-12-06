@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://liberty.mp">
+  <a href="https://blazed.mp">
     <img src="https://i.imgur.com/FiKzlFY.jpeg" width="420" />
   </a>
 </p>
