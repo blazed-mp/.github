@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://liberty.mp">
-    <img src="https://i.imgur.com/7yjtM4v.jpeg" width="420" />
+    <img src="https://i.imgur.com/FiKzlFY.jpeg" width="420" />
   </a>
 </p>
 
