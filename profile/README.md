@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://discord.gg/ZJpGamU5gt">
-    <img src="https://img.shields.io/discord/576692806727499776?label=Discord&color=5865F2" />
+    <img src="https://img.shields.io/discord/1562928611856617515?label=Discord&color=5865F2" />
   </a>
 </p>
 
