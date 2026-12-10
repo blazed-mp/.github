@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://blazed.mp">
-    <img src="https://cdn.discordapp.com/attachments/1552744458146283672/1579136562019438733/pasted-image.png?ex=6b16bd07&is=6b156b87&hm=5fd394040da3e0e46ba93c6b27a0e50d39cadeee0b3a3c71f4c896524616c55b&" width="420" />
+    <img src="https://i.imgur.com/KrqpOLE.png" width="420" />
   </a>
 </p>
 
